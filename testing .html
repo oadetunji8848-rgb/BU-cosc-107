@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BU-COSC 107 Group Assignment</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #123456;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #123456;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #123456;
+            color: white;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #123456;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>BU-COSC 107 GROUP ASSIGNMENT</h1>
+        <h2 style="color: white;">Introduction to HTML</h2>
+        <p>Department of Computer Science</p>
+        <p>Group Members: Add All Group Members' Names Here</p>
+    </header>
+
+    <!-- INTERNAL LINKING -->
+    <nav>
+        <a href="#audio-video">Audio & Video</a>
+        <a href="#linking">Internal Linking</a>
+        <a href="#tables">Tables</a>
+        <a href="#forms">Forms</a>
+        <a href="#semantic">Semantic Tags</a>
+        <a href="#entities">HTML Entities</a>
+    </nav>
+
+    <main>
+
+        <!-- TOPIC 1: AUDIO AND VIDEO ELEMENTS -->
+        <section id="audio-video">
+            <h2>1. Audio and Video Elements</h2>
+
+            <p>
+                HTML provides audio and video elements that allow users
+                to play sound and video files directly on a webpage.
+            </p>
+
+            <h3>Audio Element</h3>
+            <p>The audio tag is used to add sound to a webpage.</p>
+
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+            <h3>Video Element</h3>
+            <p>The video tag is used to display videos on a webpage.</p>
+
+            <video width="400" controls>
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <!-- TOPIC 2: INTERNAL LINKING -->
+        <section id="linking">
+            <h2>2. Internal Linking</h2>
+
+            <p>
+                Internal linking is the process of creating links
+                that connect different sections or pages within
+                the same website.
+            </p>
+
+            <p>Examples of internal links:</p>
+
+            <ul>
+                <li><a href="#tables">Go to Tables</a></li>
+                <li><a href="#forms">Go to Forms</a></li>
+                <li><a href="#semantic">Go to Semantic Tags</a></li>
+                <li><a href="#entities">Go to HTML Entities</a></li>
+            </ul>
+        </section>
+
+        <!-- TOPIC 3: TABLES -->
+        <section id="tables">
+            <h2>3. HTML Tables</h2>
+
+            <p>
+                HTML tables are used to arrange information
+                in rows and columns.
+            </p>
+
+            <table>
+                <tr>
+                    <th>S/N</th>
+                    <th>Name</th>
+                    <th>Matric Number</th>
+                    <th>Department</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Student One</td>
+                    <td>BU/2026/001</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Student Two</td>
+                    <td>BU/2026/002</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Student Three</td>
+                    <td>BU/2026/003</td>
+                    <td>Computer Science</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- TOPIC 4: FORMS -->
+        <section id="forms">
+            <h2>4. HTML Forms</h2>
+
+            <p>
+                HTML forms are used to collect information
+                from users through different input fields.
+            </p>
+
+            <form action="#" method="get">
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname"
+                       name="fullname" placeholder="Enter your full name">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                       name="email" placeholder="Enter your email">
+
+                <label for="password">Password:</label>
+                <input type="password" id="password"
+                       name="password">
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age">
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob">
+
+                <p>Gender:</p>
+
+                <input type="radio" id="male"
+                       name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female"
+                       name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <p>Choose your hobbies:</p>
+
+                <input type="checkbox" id="reading"
+                       name="hobby" value="Reading">
+                <label for="reading">Reading</label>
+
+                <input type="checkbox" id="sports"
+                       name="hobby" value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="music"
+                       name="hobby" value="Music">
+                <label for="music">Music</label>
+
+                <br><br>
+
+                <label for="department">Select Department:</label>
+
+                <select id="department" name="department">
+                    <option value="">--Select Department--</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Cyber Security">Cyber Security</option>
+                    <option value="Information Technology">
+                        Information Technology
+                    </option>
+                    <option value="Software Engineering">
+                        Software Engineering
+                    </option>
+                </select>
+
+                <label for="message">Comments:</label>
+                <textarea id="message" name="message"
+                          rows="5"
+                          placeholder="Enter your comments"></textarea>
+
+                <label for="file">Upload File:</label>
+                <input type="file" id="file" name="file">
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+            </form>
+        </section>
+
+        <!-- TOPIC 5: HTML SEMANTIC TAGS -->
+        <section id="semantic">
+            <h2>5. HTML Semantic Tags</h2>
+
+            <p>
+                Semantic tags are HTML elements that clearly describe
+                the meaning and purpose of their content.
+                They help browsers and developers understand
+                the structure of a webpage.
+            </p>
+
+            <article>
+                <h3>Article Tag</h3>
+                <p>
+                    The article tag represents independent content
+                    such as a blog post or news article.
+                </p>
+            </article>
+
+            <aside>
+                <h3>Aside Tag</h3>
+                <p>
+                    The aside tag contains additional information
+                    related to the main content.
+                </p>
+            </aside>
+
+            <figure>
+                <img src="https://via.placeholder.com/300x150"
+                     alt="Example image" width="300">
+                <figcaption>
+                    Figure: An example of an HTML image.
+                </figcaption>
+            </figure>
+
+            <details>
+                <summary>Click to learn more</summary>
+                <p>
+                    HTML semantic elements make webpages
+                    more organized and meaningful.
+                </p>
+            </details>
+        </section>
+
+        <!-- TOPIC 6: HTML ENTITIES -->
+        <section id="entities">
+            <h2>6. HTML Entities</h2>
+
+            <p>
+                HTML entities are special codes used to display
+                reserved characters and special symbols
+                that may not be easily typed on a keyboard.
+            </p>
+
+            <h3>Examples of HTML Entities</h3>
+
+            <ul>
+                <li>Less than: &lt;</li>
+                <li>Greater than: &gt;</li>
+                <li>Ampersand: &amp;</li>
+                <li>Copyright: &copy;</li>
+                <li>Registered trademark: &reg;</li>
+                <li>Trademark: &trade;</li>
+                <li>Non-breaking space: &nbsp;</li>
+                <li>Euro symbol: &euro;</li>
+                <li>Pound symbol: &pound;</li>
+                <li>Degree symbol: &deg;</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 BU-COSC 107 Group Assignment</p>
+        <p>Designed with HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
